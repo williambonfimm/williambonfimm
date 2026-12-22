@@ -77,11 +77,11 @@ A contact management system developed in **Java**, designed to register and mana
 <div align="center">
 
 <img height="170"
-  src="https://github-stats-extended.vercel.app/api?username=will-b2009&show_icons=true&theme=github_dark&hide_border=true&title_color=3FBF7F&icon_color=3FBF7F"
+  src="https://github-stats-extended.vercel.app/api?username=williambonfimm&show_icons=true&theme=github_dark&hide_border=true&title_color=3FBF7F&icon_color=3FBF7F"
   alt="GitHub Statistics" />
 
 <img height="170"
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=will-b2009&layout=compact&theme=github_dark&hide_border=true&title_color=3FBF7F"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=williambonfimm&layout=compact&theme=github_dark&hide_border=true&title_color=3FBF7F"
   alt="Most Used Languages" />
 
 </div>
