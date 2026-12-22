@@ -91,7 +91,7 @@ A contact management system developed in **Java**, designed to register and mana
 
 <div align="center">
 
-[![View My Contributions](https://img.shields.io/badge/View_My_Contributions-3FBF7F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/will-b2009?tab=overview)
+[![View My Contributions](https://img.shields.io/badge/View_My_Contributions-3FBF7F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/williambonfimm?tab=overview)
 
 </div>
 
